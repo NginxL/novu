@@ -2,7 +2,7 @@ import { anthropic } from '@ai-sdk/anthropic';
 import { generateText } from 'ai';
 import type { GraderOutcome, GraderResult } from './types.js';
 
-const DEFAULT_JUDGE_MODEL = 'claude-sonnet-4-5';
+const DEFAULT_JUDGE_MODEL = 'claude-sonnet-5-5';
 
 export async function runJudge(prompt: string, context: string, options?: { model?: string }): Promise<GraderOutcome> {
   if (!process.env.ANTHROPIC_API_KEY) {
