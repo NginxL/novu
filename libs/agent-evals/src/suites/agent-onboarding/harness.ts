@@ -106,7 +106,7 @@ function resolveTemperature(explicit?: number): number {
 }
 
 export function scenarioHarness<TParsed = ParsedCommand>(options: ScenarioHarnessOptions<TParsed>) {
-  const modelName = options.model ?? process.env.NOVU_EVAL_MODEL ?? 'claude-sonnet-4-5';
+  const modelName = options.model ?? process.env.NOVU_EVAL_MODEL ?? 'claude-sonnet-5-5';
   const maxSteps = resolveMaxSteps(options.maxSteps);
   const temperature = resolveTemperature(options.temperature);
 
